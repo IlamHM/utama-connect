@@ -1,0 +1,15 @@
+# Dependencies untuk training (train_sentiment.py), prediksi (sentiment_predict.py),
+# dan eksperimen komparasi model (experiments/compare_models.py)
+pandas
+numpy
+scikit-learn
+xgboost
+imbalanced-learn
+joblib
+nltk
+deep-translator
+spacy
+matplotlib
+seaborn
+# Model bahasa spaCy (jalankan setelah install):
+#   python -m spacy download en_core_web_sm

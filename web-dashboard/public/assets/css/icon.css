@@ -1,0 +1,22 @@
+i {
+    min-height: 24px;
+}
+
+.arrow-down {
+    width: 10px;
+    height: 10px;
+    background: url('icons/arrow-down.svg') transparent no-repeat center;
+    background-size: contain;
+    display: relative;
+    color: var(--secondary-color);
+}
+
+.arrow-up {
+    width: 10px;
+    height: 10px;
+    background: url('icons/arrow-down.svg') transparent no-repeat center;
+    background-size: contain;
+    display: relative;
+    color: var(--secondary-color);
+    rotate: 180deg;
+}
